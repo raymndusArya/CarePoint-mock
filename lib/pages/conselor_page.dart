@@ -1,7 +1,12 @@
+import 'package:carepoint/pages/page_konselor/cheryl_tan.dart';
+import 'package:carepoint/pages/page_konselor/illiyin.dart';
+import 'package:carepoint/pages/page_konselor/nadine_pratama.dart';
+import 'package:carepoint/pages/page_konselor/samantha_ng.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:carepoint/models/conselor_models.dart';
-import 'package:carepoint/components/conselor_card.dart'; 
+import 'package:carepoint/components/conselor_card.dart';
+import 'package:carepoint/routes.dart';
 
 class ConselorPage extends StatelessWidget {
   ConselorPage({super.key});
@@ -50,7 +55,10 @@ class ConselorPage extends StatelessWidget {
                   return GestureDetector(
                     onTap: () => selectedCategory.value = category,
                     child: Container(
-                      padding: EdgeInsets.symmetric(horizontal: 20, vertical: 8),
+                      padding: EdgeInsets.symmetric(
+                        horizontal: 20,
+                        vertical: 8,
+                      ),
                       decoration: BoxDecoration(
                         color: isSelected ? Color(0xFF2D5465) : Colors.white,
                         borderRadius: BorderRadius.circular(20),
@@ -95,7 +103,15 @@ class ConselorPage extends StatelessWidget {
                     // TODO: Aksi klik buat jadwal
                   },
                   onProfileTap: () {
-                    // TODO: Aksi klik lihat profil
+                    if (item.name.contains('Nadine')) {
+                      Get.to(() => NadinePratama());
+                    } else if (item.name.contains('Samantha')) {
+                      Get.to(() => SamanthaNg());
+                    } else if (item.name.contains('Cheryl')) {
+                      Get.to(() => CherylTan());
+                    } else if (item.name.contains('Illiyin')) {
+                      Get.to(() => Illiyin());
+                    }
                   },
                 );
               },

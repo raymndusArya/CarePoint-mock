@@ -7,7 +7,7 @@ class HomeGreeting extends StatelessWidget {
   const HomeGreeting({
     super.key,
     required this.name,
-    this.subtitle = 'Semoga Hari mu......',
+    this.subtitle = 'Hows your day?',
   });
 
   @override
@@ -16,7 +16,7 @@ class HomeGreeting extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
-          'Halo! $name',
+          'Hey There! $name',
           style: TextStyle(
             fontFamily: 'PlusJakartaSans',
             fontSize: 24,

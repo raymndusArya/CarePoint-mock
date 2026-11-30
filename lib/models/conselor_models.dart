@@ -21,7 +21,7 @@ final dummyCounselors = [
     tags: ['Akademik', 'Tips'],
     rating: '4.9',
     description:
-        'Berpengalaman lebih dari 8 tahun dalam membantu meringankan berbagai indikasi gangguan.',
+        'Over 8 years of experience in helping relieve a wide range of disorder symptoms.',
     imageUrl:
         'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=300',
   ),
@@ -30,7 +30,7 @@ final dummyCounselors = [
     tags: ['Akademik', 'Semua'],
     rating: '4.9',
     description:
-        'Berpengalaman lebih dari 8 tahun dalam membantu mahasiswa mengatasi mental health.',
+        'Over 8 years of experience in helping university students manage their mental health.',
     imageUrl:
         'https://images.unsplash.com/photo-1580894732444-8ecded7900cd?q=80&w=300',
   ),
@@ -39,7 +39,7 @@ final dummyCounselors = [
     tags: ['Akademik', 'Keluarga'],
     rating: '4.9',
     description:
-        'Berpengalaman lebih dari 8 tahun dalam membantu mahasiswa mengatasi mental health.',
+        'Over 8 years of experience in helping university students manage their mental health.',
     imageUrl:
         'https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=300',
   ),
@@ -48,7 +48,7 @@ final dummyCounselors = [
     tags: ['Akademik', 'Keluarga'],
     rating: '4.9',
     description:
-        'Berpengalaman lebih dari 8 tahun dalam membantu mahasiswa mengatasi mental health.',
+        'Over 8 years of experience in helping university students manage their mental health.',
     imageUrl:
         'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=300',
   ),

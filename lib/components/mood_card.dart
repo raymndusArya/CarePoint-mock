@@ -28,11 +28,11 @@ class MoodCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       width: double.infinity,
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 28),
+      padding: EdgeInsets.symmetric(horizontal: 16, vertical: 28),
       decoration: BoxDecoration(
-        color: const Color(0xFF2D5465), // Warna biru
+        color: Color(0xFF2D5465), // Warna biru
         borderRadius: BorderRadius.circular(24),
-        boxShadow: const [
+        boxShadow: [
           BoxShadow(
             color: Color(0x33000000),
             blurRadius: 20,
@@ -42,8 +42,8 @@ class MoodCard extends StatelessWidget {
       ),
       child: Column(
         children: [
-          const Text(
-            'Bagaimana Perasaanmu Hari Ini?',
+          Text(
+            "How's Felling?",
             textAlign: TextAlign.center,
             style: TextStyle(
               fontFamily: 'PlusJakartaSans',
@@ -52,7 +52,7 @@ class MoodCard extends StatelessWidget {
               color: Colors.white,
             ),
           ),
-          const SizedBox(height: 24),
+          SizedBox(height: 24),
           Row(
             children: [
               for (var i = 0; i < moods.length; i++) ...[
@@ -92,11 +92,11 @@ class MoodButton extends StatelessWidget {
       onTap: onTap,
       child: AnimatedScale(
         scale: isSelected ? 1.15 : 1.0,
-        duration: const Duration(milliseconds: 200),
+        duration: Duration(milliseconds: 200),
         child: Container(
           width: 54,
           height: 54,
-          decoration: const BoxDecoration(
+          decoration: BoxDecoration(
             color: Colors.white,
             shape: BoxShape.circle,
             boxShadow: [

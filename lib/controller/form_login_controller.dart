@@ -67,8 +67,8 @@ class FormLoginController extends GetxController {
   void login() async {
     if (txtUsername.text.trim().isEmpty || txtPassword.text.trim().isEmpty) {
       showAppSnackbar(
-        title: "Perhatian",
-        message: "Username dan password harus diisi.",
+        title: "Attention",
+        message: "Username and Password must be filled",
         isSuccess: false,
       );
       return;
@@ -94,29 +94,29 @@ class FormLoginController extends GetxController {
 
         if (loginModel.value?.status == true) {
           showAppSnackbar(
-            title: "Berhasil Masuk",
+            title: "Success Loin",
             message: loginModel.value!.message,
             isSuccess: true,
           );
           Get.offAllNamed(Routes.homePage);
         } else {
           showAppSnackbar(
-            title: "Gagal Masuk",
-            message: loginModel.value?.message ?? "Username atau password salah.",
+            title: "Failed to login",
+            message: loginModel.value?.message ?? "Username or password are incorrect.",
             isSuccess: false,
           );
         }
       } else {
         showAppSnackbar(
-          title: "Koneksi Terganggu",
-          message: "Tidak dapat terhubung ke server. Periksa internet Anda.",
+          title: "Network Error",
+          message: "Couldn't connect to server. Please check yout internet.",
           isSuccess: false,
         );
       }
     } catch (e) {
       isLoading.value = false;
       showAppSnackbar(
-        title: "Terjadi Kesalahan",
+        title: "Something Went Wrong",
         message: e.toString(),
         isSuccess: false,
       );

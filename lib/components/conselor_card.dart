@@ -120,12 +120,12 @@ class CounselorCard extends StatelessWidget {
           Row(
             children: [
               actionButton(
-                text: 'Buat Jadwal',
+                text: 'Create a schedule',
                 onTap: onScheduleTap ?? () {},
               ),
               SizedBox(width: 12),
               actionButton(
-                text: 'Lihat Profil',
+                text: 'See Profile',
                 onTap: onProfileTap ?? () {},
               ),
             ],

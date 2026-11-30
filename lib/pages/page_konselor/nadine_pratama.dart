@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:carepoint/models/statistic_models.dart';
 import 'package:carepoint/components/stat_card.dart';
+import 'package:carepoint/models/experience_models.dart';
+import 'package:carepoint/components/experience_card.dart';
 
 class NadinePratama extends StatelessWidget {
   const NadinePratama({super.key});
@@ -19,10 +21,11 @@ class NadinePratama extends StatelessWidget {
         ),
         centerTitle: true,
         title: Text(
-          'Profil Konselor',
+          'Counselor Profile',
           style: TextStyle(
             fontFamily: 'PlusJakartaSans',
             fontSize: 18,
+            fontWeight: FontWeight.bold,
             color: Colors.white,
           ),
         ),
@@ -56,7 +59,7 @@ class NadinePratama extends StatelessWidget {
               ),
             ),
             Text(
-              'Konselor Akademik',
+              'Academic Counselor',
               style: TextStyle(
                 fontFamily: 'PlusJakartaSans',
                 fontSize: 14,
@@ -81,10 +84,7 @@ class NadinePratama extends StatelessWidget {
                   ),
                   SizedBox(width: 12),
                   StatCard(
-                    item: StatisticModel(
-                      value: '3+',
-                      label: 'Year experience',
-                    ),
+                    item: StatisticModel(value: '3+', label: 'Year experience'),
                   ),
                   SizedBox(width: 12),
                   StatCard(
@@ -110,7 +110,7 @@ class NadinePratama extends StatelessWidget {
                   ),
                   SizedBox(height: 8),
                   Text(
-                    'Ms. Samantha Ng, S.Pd., adalah praktisi bimbingan dan konseling yang berkomitmen membantu siswa mengembangkan potensi diri, membangun kepercayaan diri, serta merencanakan masa depan secara positif dan terarah.',
+                    'Ms. Nadine Pratama, B.Ed., is a guidance and counseling practitioner dedicated to helping students unlock their potential, build self-confidence, and plan a positive, well-directed future.',
                     textAlign: TextAlign.justify,
                     style: TextStyle(
                       fontFamily: 'PlusJakartaSans',
@@ -121,18 +121,39 @@ class NadinePratama extends StatelessWidget {
                     ),
                   ),
                   SizedBox(height: 24),
-                  Text('Study and Experience', 
-                  style: TextStyle(
-                    fontFamily: 'PlusJakartaSans',
-                    fontSize: 16,
-                    fontWeight: FontWeight.bold,
-                    color: Colors.black87,
-                  )),
+                  Text(
+                    'Study and Experience',
+                    style: TextStyle(
+                      fontFamily: 'PlusJakartaSans',
+                      fontSize: 16,
+                      fontWeight: FontWeight.bold,
+                      color: Colors.black87,
+                    ),
+                  ),
+                  SizedBox(height: 10),
+                  // Letakkan di bawah teks 'Pendidikan dan Pengalaman':
+                  // Contoh list pengalaman kerja:
+                  ExperienceCard(
+                    item: ExperienceModel(
+                      role: 'Bachelors of Psychology',
+                      company: 'Harvard University',
+                      period: '2021 - 2025',
+                    ),
+                  ),
+                  SizedBox(height: 12),
+
+                  ExperienceCard(
+                    item: ExperienceModel(
+                      role: 'Master of Psychology',
+                      company: 'Harvard University',
+                      period: '2025 - Present',
+                    ),
+                  ),
                 ],
               ),
             ),
 
-            SizedBox(height: 300),
+            SizedBox(height: 100),
 
             // Atau Contoh 2: Kotak Sudut Melengkung (ClipRRect)
             // (Aktifkan jika lebih suka bentuk kotak melengkung)

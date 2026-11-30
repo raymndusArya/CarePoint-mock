@@ -6,13 +6,12 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:carepoint/models/conselor_models.dart';
 import 'package:carepoint/components/conselor_card.dart';
-import 'package:carepoint/routes.dart';
 
 class ConselorPage extends StatelessWidget {
   ConselorPage({super.key});
 
-  final categories = ['Semua', 'Akademik', 'Keluarga', 'Tips'];
-  final selectedCategory = 'Semua'.obs;
+  final categories = ['All', 'Academic', 'Family', 'Tips'];
+  final selectedCategory = 'All'.obs;
 
   @override
   Widget build(BuildContext context) {
@@ -27,7 +26,7 @@ class ConselorPage extends StatelessWidget {
           onPressed: () => Get.back(),
         ),
         title: Text(
-          'Konselor Tersedia',
+          'Available Counselors',
           style: TextStyle(
             fontFamily: 'PlusJakartaSans',
             fontSize: 18,

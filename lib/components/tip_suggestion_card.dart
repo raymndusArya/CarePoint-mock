@@ -7,7 +7,7 @@ class TipSuggestionCard extends StatelessWidget {
   final Color iconColor;
   final Color iconBackgroundColor;
 
-  TipSuggestionCard({
+  const TipSuggestionCard({
     super.key,
     required this.title,
     required this.subtitle,

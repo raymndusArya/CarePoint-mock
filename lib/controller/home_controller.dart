@@ -1,16 +1,17 @@
 import 'package:get/get.dart';
 
 class HomeController extends GetxController {
-  // Data user (nanti bisa diambil dari hasil login)
+  // User data (can be fetched from the login result later)
   final userName = 'Fernando Torres';
   final avatarPath = 'lib/assets/images/profile_pic.JPG';
 
-  // Kalimat motivasi hari ini
+  // Today's motivational quote
   final motivation =
-      'Besar atau kecilnya langkahmu hari ini tidak jadi masalah, '
-      'yang penting arahnya sudah benar. Konsistensi mengalahkan intensitas.';
+      "It doesn't matter whether your step today is big or small, "
+      "what matters is that you're heading in the right direction. "
+      'Consistency beats intensity.';
 
-  // Mood yang dipilih: null = belum memilih, 0..3 = urutan mood
+  // Selected mood: null = not selected yet, 0..3 = mood order
   final selectedMood = RxnInt();
 
   void selectMood(int index) {

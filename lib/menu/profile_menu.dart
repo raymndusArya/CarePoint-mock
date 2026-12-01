@@ -72,7 +72,7 @@ class ProfileMenu extends StatelessWidget {
                     ),
                     SizedBox(width: 12),
                     buildBadge(
-                      child: Text('6 Days Streak 🔥', style: TextStyle(color: Colors.white)),
+                      child: Text('6-Day Streak 🔥', style: TextStyle(color: Colors.white)),
                     ),
                   ],
                 ),
@@ -113,7 +113,7 @@ class ProfileMenu extends StatelessWidget {
                                 SizedBox(width: 8),
                                 Expanded(
                                   child: Text(
-                                    'Mode Anonim',
+                                    'Anonymous Mode',
                                     style: TextStyle(fontWeight: FontWeight.bold),
                                   ),
                                 ),
@@ -132,7 +132,7 @@ class ProfileMenu extends StatelessWidget {
                               mainAxisAlignment: MainAxisAlignment.spaceBetween,
                               children: [
                                 Text(
-                                  'Menyembunyikan Semua Identitas\nUntuk Kepentingan Privasi',
+                                  'Hides your identity\nfor privacy',
                                   style: TextStyle(fontSize: 11, color: Colors.black54),
                                 ),
                                 Obx(

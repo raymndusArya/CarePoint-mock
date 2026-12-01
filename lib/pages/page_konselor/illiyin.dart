@@ -50,7 +50,7 @@ class Illiyin extends StatelessWidget {
 
             SizedBox(height: 12),
             Text(
-              'Mr. Illiyin, S.Psi, M.Psi.',
+              'Ms. Illiyin, B.Psych., M.Psych.',
               style: TextStyle(
                 fontFamily: 'PlusJakartaSans',
                 fontSize: 18,
@@ -80,11 +80,11 @@ class Illiyin extends StatelessWidget {
               child: Row(
                 children: [
                   StatCard(
-                    item: StatisticModel(value: '40+', label: 'Chat'),
+                    item: StatisticModel(value: '40+', label: 'Chats'),
                   ),
                   SizedBox(width: 12),
                   StatCard(
-                    item: StatisticModel(value: '2+', label: 'Year experience'),
+                    item: StatisticModel(value: '2+', label: 'Years of Experience'),
                   ),
                   SizedBox(width: 12),
                   StatCard(
@@ -110,7 +110,7 @@ class Illiyin extends StatelessWidget {
                   ),
                   SizedBox(height: 8),
                   Text(
-                    'Ms. Illiyin, S.Psi, M.Ps., adalah praktisi bimbingan dan konseling yang berkomitmen membantu siswa mengembangkan potensi diri, membangun kepercayaan diri, serta merencanakan masa depan secara positif dan terarah.',
+                    "Ms. Illiyin, B.Psych., M.Psych., is a guidance and counseling practitioner committed to helping students develop their potential, build self-confidence, and plan for their future in a positive and purposeful way.",
                     textAlign: TextAlign.justify,
                     style: TextStyle(
                       fontFamily: 'PlusJakartaSans',
@@ -122,7 +122,7 @@ class Illiyin extends StatelessWidget {
                   ),
                   SizedBox(height: 24),
                   Text(
-                    'Study and Experience',
+                    'Education & Experience',
                     style: TextStyle(
                       fontFamily: 'PlusJakartaSans',
                       fontSize: 16,
@@ -135,8 +135,8 @@ class Illiyin extends StatelessWidget {
                   // Contoh list pengalaman kerja:
                   ExperienceCard(
                     item: ExperienceModel(
-                      role: 'Bachelors of Psychology',
-                      company: 'Harvard University',
+                      role: "Bachelor's in Psychology",
+                      company: 'Semarang University',
                       period: '2021 - 2025',
                     ),
                   ),
@@ -144,8 +144,8 @@ class Illiyin extends StatelessWidget {
 
                   ExperienceCard(
                     item: ExperienceModel(
-                      role: 'Master of Psychology',
-                      company: 'Harvard University',
+                      role: 'Staff at HighCompt',
+                      company: 'HighCompt',
                       period: '2025 - Present',
                     ),
                   ),

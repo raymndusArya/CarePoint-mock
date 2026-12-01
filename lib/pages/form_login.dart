@@ -27,7 +27,7 @@ class FormLogin extends StatelessWidget {
                 children: [
                   SizedBox(height: 20),
                   Text(
-                    'Selamat Datang!',
+                    'Welcome!',
                     style: TextStyle(
                       fontFamily: 'PlusJakartaSans',
                       fontSize: 26, // dari 30
@@ -37,7 +37,7 @@ class FormLogin extends StatelessWidget {
                   ),
                   SizedBox(height: 8), // dari 20
                   Text(
-                    'Silahkan Login atau Register',
+                    'Please log in or register to continue.',
                     style: TextStyle(
                       fontFamily: 'PlusJakartaSans',
                       fontSize: 15, // dari 18
@@ -67,7 +67,7 @@ class FormLogin extends StatelessWidget {
                       children: [
                         CustomTextfield(
                           label: 'Email / Username',
-                          myHint: 'e.g johdoe@gmail.com',
+                          myHint: 'e.g., johndoe@gmail.com',
                           txtController: controller.txtUsername,
                           icon: Icons.mail,
                           isOutlined: true,
@@ -76,7 +76,7 @@ class FormLogin extends StatelessWidget {
 
                         CustomTextfield(
                           label: 'Password',
-                          myHint: '***********',
+                          myHint: '',
                           txtController: controller.txtPassword,
                           icon: Icons.lock,
                           isPassword: true,
@@ -87,7 +87,7 @@ class FormLogin extends StatelessWidget {
                         Align(
                           alignment: Alignment.centerRight,
                           child: Text(
-                            'Lupa Password?',
+                            'Forgot Password?',
                             style: TextStyle(
                               fontFamily: 'PlusJakartaSans',
                               fontSize: 13, // dari 15

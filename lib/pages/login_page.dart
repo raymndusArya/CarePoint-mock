@@ -16,24 +16,24 @@ class LoginPage extends StatelessWidget {
       backgroundColor: bgColor,
       body: SafeArea(
         child: Padding(
-          padding: const EdgeInsets.fromLTRB(20, 0, 20, 32),
+          padding: EdgeInsets.fromLTRB(20, 0, 20, 32),
           child: SizedBox(
             width: double.infinity, // supaya Column selebar layar (tengah)
             child: Column(
               children: [
-                const Spacer(), // dorong konten ke tengah
+                Spacer(), // dorong konten ke tengah
                 Container(
                   width: 134,
                   height: 134,
-                  padding: const EdgeInsets.all(29),
+                  padding: EdgeInsets.all(29),
                   decoration: BoxDecoration(
                     color: Colors.white,
                     borderRadius: BorderRadius.circular(45),
                     boxShadow: [
                       BoxShadow(
-                        color: const Color(0xFF1E2A5A).withOpacity(0.12),
+                        color: Color(0xFF1E2A5A).withOpacity(0.12),
                         blurRadius: 32,
-                        offset: const Offset(0, 16),
+                        offset: Offset(0, 16),
                       ),
                     ],
                   ),
@@ -42,8 +42,8 @@ class LoginPage extends StatelessWidget {
                     fit: BoxFit.contain,
                   ),
                 ),
-                const SizedBox(height: 48),
-                const Text(
+                SizedBox(height: 48),
+                Text(
                   'CarePoint',
                   style: TextStyle(
                     fontFamily: 'PlusJakartaSans',
@@ -52,8 +52,8 @@ class LoginPage extends StatelessWidget {
                     color: Colors.black,
                   ),
                 ),
-                const SizedBox(height: 10),
-                const Text(
+                SizedBox(height: 10),
+                Text(
                   'Safe Space',
                   style: TextStyle(
                     fontFamily: 'Prata',
@@ -61,9 +61,9 @@ class LoginPage extends StatelessWidget {
                     color: Colors.black,
                   ),
                 ),
-                const SizedBox(height: 28),
-                const Text(
-                  'CarePoint by leaf team',
+                SizedBox(height: 28),
+                Text(
+                  'by leaf team',
                   style: TextStyle(
                     fontFamily: 'PlusJakartaSans',
                     fontSize: 14,
@@ -71,7 +71,7 @@ class LoginPage extends StatelessWidget {
                     color: Colors.black87,
                   ),
                 ),
-                const Spacer(), // dorong tombol ke bawah
+                Spacer(), // dorong tombol ke bawah
                 Button(
                   myText: 'Login',
                   onPressed: () {

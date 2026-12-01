@@ -43,7 +43,7 @@ class MoodCard extends StatelessWidget {
       child: Column(
         children: [
           Text(
-            "How's Felling?",
+            "How are you feeling?",
             textAlign: TextAlign.center,
             style: TextStyle(
               fontFamily: 'PlusJakartaSans',

@@ -1,34 +1,23 @@
 import 'package:flutter/material.dart';
+import 'package:carepoint/models/bottom_bar_models.dart';
 
-class CustomBottomBar extends StatelessWidget {
+class BottomBar extends StatelessWidget {
   final int currentIndex;
   final ValueChanged<int> onTap;
+  final List<BottomBarItem> items;
 
-  const CustomBottomBar({
+  const BottomBar({
     super.key,
     required this.currentIndex,
     required this.onTap,
+    this.items = bottomBarItems,
   });
 
   static const barColor = Color(0xFF4A6659);
 
-  static const icons = [
-    Icons.home_outlined,
-    Icons.menu_book_outlined,
-    Icons.chat_bubble_outline,
-    Icons.person_outline,
-  ];
-
-  static const activeIcons = [
-    Icons.home_rounded,
-    Icons.menu_book_rounded,
-    Icons.chat_bubble_rounded,
-    Icons.person_rounded,
-  ];
-
   @override
   Widget build(BuildContext context) {
-    final count = icons.length;
+    final count = items.length;
 
     // posisi pill: -1 (paling kiri) sampai 1 (paling kanan)
     final alignX = -1 + (2 * currentIndex / (count - 1));
@@ -79,7 +68,7 @@ class CustomBottomBar extends StatelessWidget {
                       scale: selected ? 1.1 : 1.0,
                       duration: const Duration(milliseconds: 250),
                       child: Icon(
-                        selected ? activeIcons[i] : icons[i],
+                        selected ? items[i].activeIcon : items[i].icon,
                         size: 28,
                         color: selected
                             ? Colors.white

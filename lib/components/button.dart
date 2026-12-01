@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:carepoint/models/button_models.dart';
 
 class Button extends StatelessWidget {
   final String myText;
@@ -13,10 +14,10 @@ class Button extends StatelessWidget {
     super.key,
     required this.myText,
     required this.onPressed,
-    this.color = const Color(0xFF4A6659),
-    this.textColor = Colors.white,
-    this.width = 300,
-    this.height = 55,
+    this.color = ButtonDefaults.color,
+    this.textColor = ButtonDefaults.textColor,
+    this.width = ButtonDefaults.width,
+    this.height = ButtonDefaults.height,
     this.leading,
   });
 
@@ -26,7 +27,7 @@ class Button extends StatelessWidget {
       width: width,
       height: height,
       decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(30),
+        borderRadius: BorderRadius.circular(ButtonDefaults.radius),
         boxShadow: [
           BoxShadow(
             color: Colors.black.withOpacity(0.18),
@@ -42,7 +43,7 @@ class Button extends StatelessWidget {
           foregroundColor: textColor,
           elevation: 0,
           shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(30),
+            borderRadius: BorderRadius.circular(ButtonDefaults.radius),
           ),
         ),
         child: Row(
@@ -55,9 +56,9 @@ class Button extends StatelessWidget {
             Text(
               myText,
               style: TextStyle(
-                fontFamily: 'PlusJakartaSans',
-                fontSize: 17,
-                fontWeight: FontWeight.w500,
+                fontFamily: ButtonDefaults.fontFamily,
+                fontSize: ButtonDefaults.fontSize,
+                fontWeight: ButtonDefaults.fontWeight,
                 color: textColor,
               ),
             ),

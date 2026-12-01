@@ -14,7 +14,7 @@ class ChatMenu extends StatelessWidget {
 
     return Column(
       children: [
-        // Header atas, pake reusable
+        // Top header, using the reusable component
         Header(
           name: controller.userName,
           avatarPath: controller.avatarPath,
@@ -23,16 +23,16 @@ class ChatMenu extends StatelessWidget {
           },
         ),
 
-        // Konten Scrollable
+        // Scrollable content
         Expanded(
           child: SingleChildScrollView(
             padding: EdgeInsets.fromLTRB(24, 28, 24, 120),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // Judul Halaman
+                // Page title
                 Text(
-                  'Pilih Metode Konsultasi',
+                  'Choose a Consultation Method',
                   style: TextStyle(
                     fontFamily: 'PlusJakartaSans',
                     fontSize: 22,
@@ -42,9 +42,9 @@ class ChatMenu extends StatelessWidget {
                 ),
                 SizedBox(height: 8),
 
-                // Deskripsi Halaman
+                // Page description
                 Text(
-                  'Kami siap mendengarkan mu. Pilih cara yang paling nyaman bagimu.',
+                  "We're ready to listen to you. Choose the way that feels most comfortable for you.",
                   style: TextStyle(
                     fontFamily: 'PlusJakartaSans',
                     fontSize: 13,
@@ -54,11 +54,11 @@ class ChatMenu extends StatelessWidget {
                 ),
                 SizedBox(height: 24),
 
-                // Kartu Chat Anonim
+                // Anonymous chat card
                 ConsultationCard(
-                  title: 'Chat Anonim',
-                  description: 'Konsultasi mendalam secara anonim dengan konselor profesional dari kami.',
-                  actionText: 'Mulai Chat Sekarang',
+                  title: 'Anonymous Chat',
+                  description: 'Have an in-depth anonymous consultation with our professional counselors.',
+                  actionText: 'Start Chatting Now',
                   icon: Icons.visibility_off_rounded,
                   backgroundColor: Color(0xFFF1F6F9),
                   iconBoxColor: Color(0xFF455A52),
@@ -67,17 +67,16 @@ class ChatMenu extends StatelessWidget {
                   subtitleColor: Colors.black54,
                   dividerColor: Colors.black12,
                   onTap: () {
-                    // TODO: Aksi mulai chat anonim
+                    // TODO: Action to start anonymous chat
                   },
                 ),
                 SizedBox(height: 16),
 
-                // Kartu Pencarian Konselor
+                // Counselor search card
                 ConsultationCard(
-                  title: 'Pencarian Konselor',
-                  description:
-                      'Mencari konselor yang sesuai dengan kebutuhanmu.',
-                  actionText: 'Mulai Mencari',
+                  title: 'Find a Counselor',
+                  description: 'Find a counselor who fits your needs.',
+                  actionText: 'Start Searching',
                   icon: Icons.search_rounded,
                   backgroundColor: Color(0xFF2D5465),
                   iconBoxColor: Color(0xFF3F6575),
@@ -91,11 +90,11 @@ class ChatMenu extends StatelessWidget {
                 ),
                 SizedBox(height: 16),
 
-                // Kartu Buat Jadwal (Background Krem)
+                // Create schedule card (cream background)
                 ConsultationCard(
-                  title: 'Buat Jadwal',
-                  description: 'Buat jadwal konsultasi untuk menentukan obrolan dengan konselor.',
-                  actionText: 'Buat Sekarang',
+                  title: 'Create a Schedule',
+                  description: 'Create a consultation schedule to set up a conversation with a counselor.',
+                  actionText: 'Create Now',
                   icon: Icons.calendar_month_rounded,
                   backgroundColor: Color(0xFFFAF2E6),
                   iconBoxColor: Color(0xFF455A52),
@@ -104,7 +103,7 @@ class ChatMenu extends StatelessWidget {
                   subtitleColor: Colors.black54,
                   dividerColor: Colors.black12,
                   onTap: () {
-                    // TODO: Aksi buat jadwal
+                    // TODO: Action to create a schedule
                   },
                 ),
               ],

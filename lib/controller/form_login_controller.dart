@@ -94,7 +94,7 @@ class FormLoginController extends GetxController {
 
         if (loginModel.value?.status == true) {
           showAppSnackbar(
-            title: "Success Loin",
+            title: "Login Successful",
             message: loginModel.value!.message,
             isSuccess: true,
           );
@@ -109,7 +109,7 @@ class FormLoginController extends GetxController {
       } else {
         showAppSnackbar(
           title: "Network Error",
-          message: "Couldn't connect to server. Please check yout internet.",
+          message: "Couldn't connect to the server. Please check your internet connection.",
           isSuccess: false,
         );
       }

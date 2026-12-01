@@ -24,7 +24,7 @@ class HomePage extends StatelessWidget {
         child: Padding(
           padding: const EdgeInsets.fromLTRB(24, 0, 24, 16),
           child: Obx(
-            () => CustomBottomBar(
+            () => BottomBar(
               currentIndex: controller.index.value,
               onTap: (i) => controller.index.value = i,
             ),

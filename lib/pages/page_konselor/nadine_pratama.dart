@@ -50,7 +50,7 @@ class NadinePratama extends StatelessWidget {
 
             SizedBox(height: 12),
             Text(
-              'Ms. Nadine Pratama, S.Psi.',
+              'Ms. Nadine Pratama, B.Psych., M.Psych.',
               style: TextStyle(
                 fontFamily: 'PlusJakartaSans',
                 fontSize: 18,
@@ -80,11 +80,11 @@ class NadinePratama extends StatelessWidget {
               child: Row(
                 children: [
                   StatCard(
-                    item: StatisticModel(value: '80+', label: 'Chat'),
+                    item: StatisticModel(value: '80+', label: 'Chats'),
                   ),
                   SizedBox(width: 12),
                   StatCard(
-                    item: StatisticModel(value: '3+', label: 'Year experience'),
+                    item: StatisticModel(value: '3+', label: 'Years of Experience'),
                   ),
                   SizedBox(width: 12),
                   StatCard(
@@ -110,7 +110,7 @@ class NadinePratama extends StatelessWidget {
                   ),
                   SizedBox(height: 8),
                   Text(
-                    'Ms. Nadine Pratama, B.Ed., is a guidance and counseling practitioner dedicated to helping students unlock their potential, build self-confidence, and plan a positive, well-directed future.',
+                    'Ms. Nadine Pratama, B.Psych., M.Psych., is a guidance and counseling practitioner dedicated to helping students unlock their potential, build self-confidence, and plan a positive, well-directed future.',
                     textAlign: TextAlign.justify,
                     style: TextStyle(
                       fontFamily: 'PlusJakartaSans',
@@ -122,7 +122,7 @@ class NadinePratama extends StatelessWidget {
                   ),
                   SizedBox(height: 24),
                   Text(
-                    'Study and Experience',
+                    'Education & Experience',
                     style: TextStyle(
                       fontFamily: 'PlusJakartaSans',
                       fontSize: 16,
@@ -135,7 +135,7 @@ class NadinePratama extends StatelessWidget {
                   // Contoh list pengalaman kerja:
                   ExperienceCard(
                     item: ExperienceModel(
-                      role: 'Bachelors of Psychology',
+                      role: "Bachelor's in Psychology",
                       company: 'Harvard University',
                       period: '2021 - 2025',
                     ),
@@ -144,7 +144,7 @@ class NadinePratama extends StatelessWidget {
 
                   ExperienceCard(
                     item: ExperienceModel(
-                      role: 'Master of Psychology',
+                      role: "Master's in Psychology",
                       company: 'Harvard University',
                       period: '2025 - Present',
                     ),

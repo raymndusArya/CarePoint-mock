@@ -47,7 +47,7 @@ class CherylTan extends StatelessWidget {
             ),
             SizedBox(height: 12),
             Text(
-              'Ms. Cheryl Tan, S.Psi, M.Psi',
+              'Ms. Cheryl Tan, B.Psych., M.Psych.',
               style: TextStyle(
                 fontFamily: 'PlusJakartaSans',
                 fontWeight: FontWeight.bold,
@@ -76,7 +76,7 @@ class CherylTan extends StatelessWidget {
               child: Row(
                 children: [
                   StatCard(
-                    item: StatisticModel(value: '150+', label: 'Chat'),
+                    item: StatisticModel(value: '150+', label: 'Chats'),
                   ),
                   SizedBox(width: 14),
                   StatCard(
@@ -109,7 +109,7 @@ class CherylTan extends StatelessWidget {
                   ),
                   SizedBox(height: 8),
                   Text(
-                    'Berpengalaman membantu siswa SMP / SMA menghadapi tantangan akademik dan tekanan mental dengan pendekatan yang empati dan solusi sentris. Fokus Utama saya adalah menciptakan ruang aman bagi remaja untuk bercerita.',
+                    'Experienced in helping middle and high school students navigate academic challenges and emotional stress with an empathetic, solution-focused approach. I am committed to creating a safe space where young people can talk openly.',
                     style: TextStyle(
                       fontFamily: 'PlusJakartaSans',
                       fontSize: 13,
@@ -120,7 +120,7 @@ class CherylTan extends StatelessWidget {
                   ),
                   SizedBox(height: 26),
                   Text(
-                    'Study and Experience',
+                    'Education & Experience',
                     style: TextStyle(
                       fontFamily: 'PlusJakartaSans',
                       fontSize: 16,
@@ -132,7 +132,7 @@ class CherylTan extends StatelessWidget {
                   SizedBox(height: 10),
                   ExperienceCard(
                     item: ExperienceModel(
-                      role: 'Bachelors of Psychology',
+                      role: "Bachelor's in Psychology",
                       company: 'University of Indonesia',
                       period: '2014 - 2016',
                     ),

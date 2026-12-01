@@ -7,7 +7,7 @@ class MotivationCard extends StatelessWidget {
   const MotivationCard({
     super.key,
     required this.text,
-    this.title = 'Motivasi Hari Ini',
+    this.title = "Today's Motivation",
   });
 
   @override

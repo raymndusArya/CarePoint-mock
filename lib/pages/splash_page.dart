@@ -73,7 +73,7 @@ class SplashPage extends StatelessWidget {
               ),
               SizedBox(height: 28),
               Text(
-                'CarePoint by leaf team',
+                'by the Leaf Team',
                 style: TextStyle(
                   fontFamily: 'PlusJakartaSans',
                   fontSize: 14,

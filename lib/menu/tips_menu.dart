@@ -14,7 +14,7 @@ class TipsMenu extends StatelessWidget {
 
     return Column(
       children: [
-        // Header atas (reusable component)
+        // Top header (reusable component)
         Header(
           name: controller.userName,
           avatarPath: controller.avatarPath,
@@ -23,7 +23,7 @@ class TipsMenu extends StatelessWidget {
           },
         ),
 
-        // Konten Scrollable
+        // Scrollable content
         Expanded(
           child: SingleChildScrollView(
             padding: EdgeInsets.fromLTRB(24, 24, 24, 120),
@@ -31,9 +31,9 @@ class TipsMenu extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
               
-                // Bagian: Sedang Populer
+                // Section: Popular
                 Text(
-                  'Sedang Populer',
+                  'Popular',
                   style: TextStyle(
                     fontFamily: 'PlusJakartaSans',
                     fontSize: 20,
@@ -43,7 +43,7 @@ class TipsMenu extends StatelessWidget {
                 ),
                 SizedBox(height: 16),
 
-                // Kartu Banner Populer
+                // Popular banner card
                 Container(
                   width: double.infinity,
                   height: 220,
@@ -82,7 +82,7 @@ class TipsMenu extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          'Cara mengatasi burnout\nsaat ujian',
+                          'How to recover from burnout\nduring exams',
                           style: TextStyle(
                             fontFamily: 'PlusJakartaSans',
                             fontSize: 18,
@@ -94,7 +94,7 @@ class TipsMenu extends StatelessWidget {
                         SizedBox(height: 12),
                         Row(
                           children: [
-                            // Tombol 1: Baca Selengkapnya
+                            // Button 1: Read more
                             Container(
                               padding: EdgeInsets.symmetric(
                                 horizontal: 14,
@@ -105,7 +105,7 @@ class TipsMenu extends StatelessWidget {
                                 borderRadius: BorderRadius.circular(20),
                               ),
                               child: Text(
-                                'Baca Selengkapnya',
+                                'Read more',
                                 style: TextStyle(
                                   fontFamily: 'PlusJakartaSans',
                                   fontSize: 11,
@@ -116,7 +116,7 @@ class TipsMenu extends StatelessWidget {
                             ),
                             SizedBox(width: 8),
 
-                            // Tombol 2: Tips Populer
+                            // Button 2: Popular Tips
                             Container(
                               padding: EdgeInsets.symmetric(
                                 horizontal: 14,
@@ -127,7 +127,7 @@ class TipsMenu extends StatelessWidget {
                                 borderRadius: BorderRadius.circular(20),
                               ),
                               child: Text(
-                                'Tips Populer',
+                                'Popular Tips',
                                 style: TextStyle(
                                   fontFamily: 'PlusJakartaSans',
                                   fontSize: 11,
@@ -145,10 +145,10 @@ class TipsMenu extends StatelessWidget {
                 SizedBox(height: 28),
 
                 // -------------------------------------------------------------
-                // Bagian: Saran hari ini
+                // Section: Today's suggestion
                 // -------------------------------------------------------------
                 Text(
-                  'Saran hari ini',
+                  "Today's Suggestions",
                   style: TextStyle(
                     fontFamily: 'PlusJakartaSans',
                     fontSize: 20,
@@ -158,21 +158,21 @@ class TipsMenu extends StatelessWidget {
                 ),
                 SizedBox(height: 16),
 
-                // Item Saran 1
+                // Suggestion item 1
                 TipSuggestionCard(
-                  title: 'Latihan pernafasan 5 menit',
-                  subtitle: 'Sesi singkat untuk meredakan\nkecemasan berat.',
+                  title: '5-minute breathing exercise',
+                  subtitle: 'A short session to ease\nintense anxiety.',
                   icon: Icons.air_rounded,
                   iconColor: Color(0xFF29B6F6),
                   iconBackgroundColor: Color(0xFFE1F5FE),
                 ),
                 SizedBox(height: 14),
 
-                // Item Saran 2
+                // Suggestion item 2
                 TipSuggestionCard(
-                  title: 'Membiasakan tidur sehat',
+                  title: 'Building healthy sleep habits',
                   subtitle:
-                      'Tips agar setiap bangun tidur badan\nterasa segar.',
+                      'Tips to wake up feeling\nrefreshed every day.',
                   icon: Icons.nightlight_round,
                   iconColor: Color(0xFF1B1B1B),
                   iconBackgroundColor: Color(0xFFE8F8EE),

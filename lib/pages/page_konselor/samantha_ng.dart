@@ -83,7 +83,10 @@ class SamanthaNg extends StatelessWidget {
                   ),
                   SizedBox(width: 12),
                   StatCard(
-                    item: StatisticModel(value: '3+', label: 'Years of Experience'),
+                    item: StatisticModel(
+                      value: '3+',
+                      label: 'Years of Experience',
+                    ),
                   ),
                   SizedBox(width: 12),
                   StatCard(
@@ -134,13 +137,23 @@ class SamanthaNg extends StatelessWidget {
                   ExperienceCard(
                     item: ExperienceModel(
                       role: "Bachelor's in Counseling Psychology",
-                      company: 'S University',
+                      company: 'Stanford University',
                       period: '2021 - 2025',
+                    ),
+                  ),
+
+                  SizedBox(height: 10),
+                  ExperienceCard(
+                    item: ExperienceModel(
+                      role: "Master in Counseling Psychology",
+                      company: 'Stanford University',
+                      period: '2025 - Present',
                     ),
                   ),
                 ],
               ),
             ),
+            SizedBox(height: 100),
           ],
         ),
       ),

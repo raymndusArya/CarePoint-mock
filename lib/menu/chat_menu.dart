@@ -67,7 +67,7 @@ class ChatMenu extends StatelessWidget {
                   subtitleColor: Colors.black54,
                   dividerColor: Colors.black12,
                   onTap: () {
-                    // TODO: Action to start anonymous chat
+                    Get.toNamed("/searching");
                   },
                 ),
                 SizedBox(height: 16),

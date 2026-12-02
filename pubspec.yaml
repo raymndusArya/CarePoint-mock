@@ -71,6 +71,8 @@ flutter:
   assets:
     - lib/assets/images/leaf.png
     - lib/assets/images/profile_pic.JPG
+    - lib/assets/gif/searching.gif
+    - lib/assets/gif/search_succesfull.gif
 
 
 

@@ -8,7 +8,8 @@ import 'package:carepoint/pages/conselor_page.dart';
 import 'package:carepoint/pages/page_konselor/cheryl_tan.dart';
 import 'package:carepoint/pages/page_konselor/illiyin.dart';
 import 'package:carepoint/pages/page_konselor/nadine_pratama.dart';
-import 'package:carepoint/pages/page_konselor/samantha_ng.dart';    
+import 'package:carepoint/pages/page_konselor/samantha_ng.dart'; 
+import 'package:carepoint/pages/searching_page.dart';   
 
 class Routes {
   static const splashPage = "/splashPage";
@@ -21,6 +22,7 @@ class Routes {
   static const illiyin = "/illiyin";
   static const nadinePratama = "/nadine";
   static const samanthaNg = "/samantha";
+  static const searchingPage = "/searching";
 
   static final myPages = [
     GetPage(name: splashPage, page: () => SplashPage()),
@@ -33,6 +35,7 @@ class Routes {
     GetPage(name: illiyin, page: () => Illiyin()),
     GetPage(name: nadinePratama, page: () => NadinePratama()),
     GetPage(name: samanthaNg, page: () => SamanthaNg()),
+    GetPage(name: searchingPage, page: () => SearchingPage()),
 
     GetPage(
       name: loginPage,

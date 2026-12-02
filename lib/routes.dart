@@ -10,6 +10,7 @@ import 'package:carepoint/pages/page_konselor/illiyin.dart';
 import 'package:carepoint/pages/page_konselor/nadine_pratama.dart';
 import 'package:carepoint/pages/page_konselor/samantha_ng.dart'; 
 import 'package:carepoint/pages/searching_page.dart';   
+import 'package:carepoint/pages/searching_succesfull.dart';
 
 class Routes {
   static const splashPage = "/splashPage";
@@ -23,6 +24,7 @@ class Routes {
   static const nadinePratama = "/nadine";
   static const samanthaNg = "/samantha";
   static const searchingPage = "/searching";
+  static const searchingSucces = "/succes";
 
   static final myPages = [
     GetPage(name: splashPage, page: () => SplashPage()),
@@ -36,6 +38,7 @@ class Routes {
     GetPage(name: nadinePratama, page: () => NadinePratama()),
     GetPage(name: samanthaNg, page: () => SamanthaNg()),
     GetPage(name: searchingPage, page: () => SearchingPage()),
+    GetPage(name: searchingSucces, page: () => SearchingSuccesfull()),
 
     GetPage(
       name: loginPage,

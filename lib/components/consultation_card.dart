@@ -8,18 +8,20 @@ class ConsultationCard extends StatelessWidget {
   final Color backgroundColor;
   final Color iconBoxColor;
   final Color iconColor;
+  final FontWeight textWeight;
   final Color textColor;
   final Color subtitleColor;
   final Color dividerColor;
   final VoidCallback onTap;
 
-  ConsultationCard({
+  const ConsultationCard({
     super.key,
     required this.title,
     required this.description,
     required this.actionText,
     required this.icon,
     required this.backgroundColor,
+    required this.textWeight,
     required this.iconBoxColor,
     required this.iconColor,
     required this.textColor,
@@ -59,11 +61,7 @@ class ConsultationCard extends StatelessWidget {
                     color: iconBoxColor,
                     borderRadius: BorderRadius.circular(12),
                   ),
-                  child: Icon(
-                    icon,
-                    color: iconColor,
-                    size: 22,
-                  ),
+                  child: Icon(icon, color: iconColor, size: 22),
                 ),
                 SizedBox(width: 14),
                 Expanded(
@@ -88,17 +86,14 @@ class ConsultationCard extends StatelessWidget {
                 fontFamily: 'PlusJakartaSans',
                 fontSize: 12,
                 color: subtitleColor,
+                fontWeight: FontWeight.bold,
                 height: 1.4,
               ),
             ),
             SizedBox(height: 14),
 
             // Garis Pembatas
-            Container(
-              width: double.infinity,
-              height: 1,
-              color: dividerColor,
-            ),
+            Container(width: double.infinity, height: 1, color: dividerColor),
             SizedBox(height: 12),
 
             // Tombol Aksi + Panah
@@ -114,11 +109,7 @@ class ConsultationCard extends StatelessWidget {
                   ),
                 ),
                 SizedBox(width: 6),
-                Icon(
-                  Icons.arrow_forward_rounded,
-                  size: 16,
-                  color: textColor,
-                ),
+                Icon(Icons.arrow_forward_rounded, size: 16, color: textColor),
               ],
             ),
           ],

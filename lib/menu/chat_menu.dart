@@ -62,9 +62,10 @@ class ChatMenu extends StatelessWidget {
                   icon: Icons.visibility_off_rounded,
                   backgroundColor: Color(0xFFF1F6F9),
                   iconBoxColor: Color(0xFF455A52),
+                  textWeight: FontWeight.bold,
                   iconColor: Colors.white,
                   textColor: Colors.black87,
-                  subtitleColor: Colors.black54,
+                  subtitleColor: Colors.black87,
                   dividerColor: Colors.black12,
                   onTap: () {
                     Get.toNamed("/searching");
@@ -77,6 +78,7 @@ class ChatMenu extends StatelessWidget {
                   title: 'Find a Counselor',
                   description: 'Find a counselor who fits your needs.',
                   actionText: 'Start Searching',
+                  textWeight: FontWeight.bold,
                   icon: Icons.search_rounded,
                   backgroundColor: Color(0xFF2D5465),
                   iconBoxColor: Color(0xFF3F6575),
@@ -98,6 +100,7 @@ class ChatMenu extends StatelessWidget {
                   icon: Icons.calendar_month_rounded,
                   backgroundColor: Color(0xFFFAF2E6),
                   iconBoxColor: Color(0xFF455A52),
+                  textWeight: FontWeight.bold,
                   iconColor: Colors.white,
                   textColor: Colors.black87,
                   subtitleColor: Colors.black54,

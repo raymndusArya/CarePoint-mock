@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class ExPage extends StatelessWidget {
-  ExPage({super.key});
+  const ExPage({super.key});
 
   @override
   Widget build(BuildContext context) {

@@ -103,7 +103,7 @@ class ChatMenu extends StatelessWidget {
                   textWeight: FontWeight.bold,
                   iconColor: Colors.white,
                   textColor: Colors.black87,
-                  subtitleColor: Colors.black54,
+                  subtitleColor: Color(0xFF64615C),
                   dividerColor: Colors.black12,
                   onTap: () {
                     // TODO: Action to create a schedule

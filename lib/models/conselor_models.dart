@@ -5,7 +5,7 @@ class CounselorModels {
   final String description;
   final String imageUrl;
 
-  CounselorModels({
+  const CounselorModels({
     required this.name,
     required this.tags,
     required this.rating,
